@@ -1,0 +1,23 @@
+# Test Evidence
+
+## Test Execution Summary
+All TestNG tests executed successfully.
+
+### Console Output
+PASSED: testBasicInput
+PASSED: testSpecialCharacters
+PASSED: testWhitespaceIgnored
+PASSED: testEmptyInput
+
+## Manual Run Evidence
+Input:
+hello world
+
+Output:
+h:1, e:1, l:3, o:2, w:1, r:1, d:1,
+
+Screenshots attached in the docs/screenshots folder
+
+
+## Cross-Browser Testing
+Not applicable — this is a console-based Java application.

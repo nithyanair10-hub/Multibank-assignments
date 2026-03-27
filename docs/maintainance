@@ -1,0 +1,19 @@
+# Maintenance & Extension Guide
+
+## How to Maintain
+- Keep logic isolated in CharacterFrequency.java
+- Add new tests for every new feature
+- Use meaningful commit messages
+- Run `mvn test` before every commit
+
+## How to Extend
+1. Add case-insensitive mode
+2. Add whitespace counting
+3. Add file input support
+4. Add GUI or web interface
+5. Add performance benchmarking for large inputs
+
+## Best Practices
+- Keep methods small and focused
+- Avoid duplicating logic
+- Update documentation when behavior changes

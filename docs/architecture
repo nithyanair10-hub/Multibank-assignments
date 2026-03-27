@@ -1,0 +1,26 @@
+# Architecture & Design Decisions
+
+## Overview
+The system consists of:
+- CharacterFrequency.java: core logic
+- Application.java: console runner
+- CharacterFrequencyTest.java: automated TestNG tests
+
+## Key Decisions
+### 1. LinkedHashMap
+Chosen to preserve insertion order.
+
+### 2. Whitespace Ignored
+Whitespace does not contribute meaningful character frequency and is skipped.
+
+### 3. Case Sensitivity
+'A' and 'a' are treated as different characters to avoid altering user input.
+
+## Trade-offs
+- Ignoring whitespace simplifies output but may not suit all use cases.
+- Case sensitivity may require normalization in future versions.
+
+## Extensibility
+- Add case-insensitive mode
+- Add whitespace counting
+- Add file input support
